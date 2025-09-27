@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="practica4.js"></script>
+</head>
+<body>
+    <h1>Media de Notas</h1>
+    <button onclick="document.getElementById('resultado').textContent = 'La nota media es: ' + promedio.toFixed(2)">Mostrar media</button>
+
+  <button onclick="
+    if (isNaN(promedio)) {
+      document.getElementById('resultado').textContent = 'Por favor, ingresa un valor numérico.';
+    } else if (promedio >= 0 && promedio <= 2.99) {
+      document.getElementById('resultado').textContent = 'El alumno ha sacado un ' + promedio.toFixed(2) + ' que corresponde a: Muy deficiente';
+    } else if (promedio >= 3 && promedio <= 4.99) {
+      document.getElementById('resultado').textContent = 'El alumno ha sacado un ' + promedio.toFixed(2) + ' que corresponde a: Deficiente';
+    } else if (promedio >= 5 && promedio <= 5.99) {
+      document.getElementById('resultado').textContent = 'El alumno ha sacado un ' + promedio.toFixed(2) + ' que corresponde a: Suficiente';
+    } else if (promedio >= 6 && promedio <= 6.99) {
+      document.getElementById('resultado').textContent = 'El alumno ha sacado un ' + promedio.toFixed(2) + ' que corresponde a: Bien';
+    } else if (promedio >= 7 && promedio <= 8.99) {
+      document.getElementById('resultado').textContent = 'El alumno ha sacado un ' + promedio.toFixed(2) + ' que corresponde a: Notable';
+    } else if (promedio >= 9 && promedio <= 10) {
+      document.getElementById('resultado').textContent = 'El alumno ha sacado un ' + promedio.toFixed(2) + ' que corresponde a: Sobresaliente';
+    } else {
+      document.getElementById('resultado').textContent = 'Nota fuera de rango.';
+    }
+  ">Mostrar correspondencia</button>
+
+  <div id="resultado" style="margin-top:1rem; font-weight:600;"></div>
+</body>
+</html>
